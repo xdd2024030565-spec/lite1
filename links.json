@@ -43,6 +43,15 @@
   ],
   "links": [
     {
+      "id": "mwrg47g0035fn",
+      "url": "https://console.tailscale.com/admin/dns",
+      "title": "https://console.tailscale.com/admin/dns",
+      "categoryId": "mto9jczb664su",
+      "note": "",
+      "pinned": false,
+      "added": "2026-11-22T06:18:21.744Z"
+    },
+    {
       "id": "mwrdn92roe36q",
       "url": "https://agent.teleai.com.cn/teleagent",
       "title": "t天翼ai：云电脑",
