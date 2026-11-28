@@ -43,6 +43,15 @@
   ],
   "links": [
     {
+      "id": "mx00y5wgu4qn5",
+      "url": "https://muse.ai/?activation_view=setup",
+      "title": "https://muse.ai/?activation_view=setup",
+      "categoryId": "muicpu9tssv9s",
+      "note": "",
+      "pinned": false,
+      "added": "2026-11-28T06:23:41.152Z"
+    },
+    {
       "id": "mwrg47g0035fn",
       "url": "https://console.tailscale.com/admin/dns",
       "title": "tailscale",
