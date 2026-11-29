@@ -7,6 +7,14 @@
 - 🚀 **国内加速地址（帽子云）**: https://lite1-3d8c30u.maozi.io/
 - 📦 GitHub Pages 原始地址: https://xdd2024030565-spec.github.io/lite1/
 
+## 站内导航
+
+左侧导航「工具」分组下可直接进入各配套页面：
+
+- 📚 阅读器 `reader.html`（书架 / 正文，顶栏有「⌂ 回首页」）
+- 🤖 AI 助手 `ai.html`
+- 🗨️ **网页聊天（2026-11-29 新增）** https://webchat-10i3d8c30u.maozi.io/ —— 兼容版网页聊天，DeepSeek / Grok 网页版登录态经 Worker 反代复用；那边顶栏有「⌂ 返回」回到本站首页，右下角有 CF 节点悬浮球可刷新网络
+
 ## 加速方案
 
 通过帽子云（maoziyun）部署，国内访问速度大幅提升。
