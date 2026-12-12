@@ -43,24 +43,6 @@
   ],
   "links": [
     {
-      "id": "mxkn6tc8719n6",
-      "url": "https://dashboard.katabump.com/dashboard",
-      "title": "katabump",
-      "categoryId": "mto9jczb664su",
-      "note": "",
-      "pinned": false,
-      "added": "2026-12-12T16:41:39.848Z"
-    },
-    {
-      "id": "mxkmua9570a4r",
-      "url": "https://my.dnshe.com/index.php?m=domain_hub&view=domains",
-      "title": "DNSHE",
-      "categoryId": "mto9jczb664su",
-      "note": "",
-      "pinned": false,
-      "added": "2026-12-12T16:31:55.241Z"
-    },
-    {
       "id": "mx00y5wgu4qn5",
       "url": "https://muse.ai/?activation_view=setup",
       "title": "muse.ai",

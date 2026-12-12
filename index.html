@@ -1119,7 +1119,65 @@ body.sidebar-open .sidebar{transform:translate3d(0,0,0);backdrop-filter:blur(20p
   function $(id){return document.getElementById(id);}
   function gid(){return Date.now().toString(36)+Math.random().toString(36).substr(2,5);}
   function getDomain(u){try{return new URL(u).hostname.replace(/^www\./,"");}catch(e){return u;}}
-  function getFavUrl(u){return"https://www.google.com/s2/favicons?domain="+getDomain(u)+"&sz=64";}
+  var FAV_SRC=[
+ function(d){return 'https://api.xinac.net/icon/?url='+encodeURIComponent(d);},
+ function(d){return 'https://favicon.im/'+encodeURIComponent(d)+'?larger=true';},
+ function(d){return 'https://favicon.splitbee.io/?url='+encodeURIComponent(d);}
+];
+var FAV_HIT={}; /* 域名 -> 已命中的源序号，跨重渲染复用，避免反复回退 */
+function favDomain(u){var d='';try{d=getDomain(u)||'';}catch(e){d='';}return d;}
+function favSrcAt(d,i){return FAV_SRC[i]?FAV_SRC[i](d):'';}
+function favIdx(u){var d=favDomain(u);return FAV_HIT[d]||0;}
+function favIcon(u){var d=favDomain(u);return favSrcAt(d,FAV_HIT[d]||0);}
+function favFail(img){var p=img.parentNode;if(!p)return;if(p.className.indexOf('fchip')>=0){p.className='fchip noimg';}else{if(p.classList)p.classList.add('noimg');img.remove();}}
+function favNext(img){
+ var d=img.getAttribute('data-fd')||'',i=(+img.getAttribute('data-fs')||0)+1;
+ if(i<FAV_SRC.length){
+  clearTimeout(img._favT);
+  img.setAttribute('data-fs',i);
+  img.src=favSrcAt(d,i);
+  img.removeAttribute('data-armed');favArm(img); /* 下一个源同样受超时保护 */
+  return true;
+ }
+ return false;
+}
+function favArm(img){ /* 挂起超时兜底：源不回包也切下一个，避免一直空白 */
+ if(!img||img.getAttribute('data-armed'))return;
+ img.setAttribute('data-armed','1');
+ img._favT=setTimeout(function(){if(img.complete&&img.naturalWidth>16)return;favNext(img)||favFail(img);},2600);
+}
+var favIO=null;
+function favWatch(img){ /* lazy 图离屏时不加载，等进入视口再计时，避免误判失败 */
+ if(!img||img.getAttribute('data-armed'))return;
+ if(img.complete&&img.naturalWidth>16)return;
+ if(!window.IntersectionObserver){favArm(img);return;}
+ if(!favIO){favIO=new window.IntersectionObserver(function(es){
+  for(var i=0;i<es.length;i++){if(es[i].isIntersecting){favIO.unobserve(es[i].target);favArm(es[i].target);}}
+ },{rootMargin:'300px'});}
+ favIO.observe(img);
+}
+function favSweep(root){
+ var ns=(root||document).querySelectorAll('img[data-fs]'),i;
+ for(i=0;i<ns.length;i++){if(ns[i].complete&&ns[i].naturalWidth>16)continue;favWatch(ns[i]);}
+}
+window.favOnload=function(img){
+ clearTimeout(img._favT);
+ var d=img.getAttribute('data-fd')||'',i=+img.getAttribute('data-fs')||0,w=img.naturalWidth||0;
+ if(w<=16){ /* 0=坏图/SVG占位，16=灰色占位图：都换下一个源 */
+  if(favNext(img))return;
+  favFail(img);return;}
+ FAV_HIT[d]=i;
+ var p=img.parentNode;if(p&&p.className.indexOf('fchip')>=0){p.className='fchip hasimg';}
+};
+window.favOnerror=function(img){
+ clearTimeout(img._favT);
+ if(favNext(img))return;
+ img.onerror=null;favFail(img);
+};
+(function(){try{
+ var mo=new MutationObserver(function(){if(mo._q)return;mo._q=1;setTimeout(function(){mo._q=0;favSweep();},60);});
+ mo.observe(document.body||document.documentElement,{childList:true,subtree:true});
+}catch(e){}})();
   function getLetter(t){return String(t||"?").charAt(0).toUpperCase();}
   function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}
   function timeAgo(d){var days=Math.floor((new Date()-new Date(d))/864e5);if(days===0)return"今天";if(days===1)return"昨天";if(days<7)return days+"天前";if(days<30)return Math.floor(days/7)+"周前";return Math.floor(days/30)+"个月前";}
@@ -1416,9 +1474,9 @@ body.sidebar-open .sidebar{transform:translate3d(0,0,0);backdrop-filter:blur(20p
   }
   function renderCard(l){
     var cat=S.categories.find(function(c){return c.id===l.categoryId;});
-    var cn=cat?cat.name:"未分类"; var dom=getDomain(l.url); var ts=timeAgo(l.added); var lt=getLetter(l.title); var fu=getFavUrl(l.url);
+    var cn=cat?cat.name:"未分类"; var dom=getDomain(l.url); var ts=timeAgo(l.added); var lt=getLetter(l.title); var fu=favIcon(l.url);
     var h='<li class="link-card"><div class="link-row">';
-    h+='<div class="link-favicon">'+esc(lt)+'<img src="'+fu+'" loading="lazy" alt="" onerror="this.parentNode.classList.add(\'noimg\');this.remove()"></div>';
+    h+='<div class="link-favicon">'+esc(lt)+'<img src="'+esc(fu)+'" loading="lazy" alt="" data-fs="'+favIdx(l.url)+'" data-fd="'+esc(favDomain(l.url))+'" onload="favOnload(this)" onerror="favOnerror(this)"></div>';
     h+='<div class="link-info"><div class="link-title">'+esc(l.title)+'</div><div class="link-meta">';
     h+='<a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(dom)+'</a>';
     h+='<span class="dot">·</span><span>'+esc(cn)+'</span><span class="dot">·</span><span>'+ts+'</span>';
@@ -1492,7 +1550,7 @@ body.sidebar-open .sidebar{transform:translate3d(0,0,0);backdrop-filter:blur(20p
     var h='<div class="folder-stack" data-n="'+show.length+'" title="'+esc(f&&f.name||'')+' · '+total+' 个网址">';
     for(var i=0;i<show.length;i++){                     // 第 1 个在最前(最左)、层级最高
       var l=show[i];
-      h+='<i>'+esc(getLetter(l.title||l.url))+'<img src="'+esc(getFavUrl(l.url))+'" loading="lazy" alt="" onerror="this.remove()"></i>';
+      h+='<i>'+esc(getLetter(l.title||l.url))+'<img src="'+esc(favIcon(l.url))+'" loading="lazy" alt="" data-fs="'+favIdx(l.url)+'" data-fd="'+esc(favDomain(l.url))+'" onload="favOnload(this)" onerror="favOnerror(this)"></i>';
     }
     if(total>show.length) h+='<b class="more">'+total+'</b>';
     return h+'</div>';

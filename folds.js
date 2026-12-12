@@ -18,7 +18,7 @@
   function gid(){ return "f_" + Date.now().toString(36) + Math.random().toString(36).substr(2,5); }
   function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
   function getDomain(u){ try{ return new URL(u).hostname.replace(/^www\./,""); }catch(e){ return String(u||""); } }
-  function getFavUrl(u){ return "https://www.google.com/s2/favicons?domain=" + getDomain(u) + "&sz=64"; }
+  function getFavUrl(u){ return "https://favicon.im/" + getDomain(u) + "?larger=true"; }
   function getLetter(t){ return String(t||"?").charAt(0).toUpperCase(); }
 
   // ===== 会话级展开状态 =====

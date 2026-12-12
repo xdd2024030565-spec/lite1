@@ -26,6 +26,22 @@
 - Worker 代理地址: https://wangzhi-proxy.xdd2024030565.workers.dev/
 - 自定义域名: https://nav.yongjiu.ccwu.cc/
 
+## 网址图标（favicon）多源兜底（2026-12-13）
+
+图标原来只走 `www.google.com/s2/favicons`，国内网络下经常取不到，表现为「有时候图标不加载」。现在改为三级源级联，任一源成功即停：
+
+| 顺序 | 源 | 说明 |
+|---|---|---|
+| 1 | `api.xinac.net/icon/?url=` | 最快（实测 0.05–0.11s） |
+| 2 | `favicon.im/<domain>?larger=true` | 覆盖率最好（实测 34/34），主力兜底 |
+| 3 | `favicon.splitbee.io/?url=` | 补长尾 |
+
+- `index.html` 内 `FAV_SRC` + `favIcon`/`favOnload`/`favOnerror`：图片带 `data-fs`/`data-fd`，`onerror` 或 2.6s 超时就切下一个源，全失败保留首字母兜底
+- 占位图按 `naturalWidth <= 16` 识别（几个源对不存在的域名会返回 200 的灰色占位图）
+- 命中源记在 `FAV_HIT[域名]`，重渲染不再从第一源重试
+- `loading="lazy"` 的离屏图用 `IntersectionObserver` 进视口后才计时；`MutationObserver` 接管新插入的图片，无需在 `renderCard`/`foldStackHtml` 里插桩
+- `folds.js`（遗留独立文件，页面已不引用）同步把 `getFavUrl` 换成 `favicon.im`
+
 ## 阅读器（reader.html）
 
 与 lite 仓库共用同一份阅读器界面（2026-11-14 统一升级）：
