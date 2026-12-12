@@ -289,3 +289,39 @@ token 只从环境变量读，不会落盘。
 - `POST /v1/chat/completions`（流式）→ 137 个 chunk + `[DONE]`，`delta.content` 正常
 - CORS：`Origin: https://lite1-3d8c30u.maozi.io` → `access-control-allow-origin: https://lite1-3d8c30u.maozi.io`
 - 线上站点 <https://xdd2024030565-spec.github.io/lite1/ai.html> 实测可正常对话
+
+## CORS 白名单（踩过两次的坑，改域名必看）
+
+症状：**页面能打开，但里面全是离线的** —— 列表停在快照、阅读器不拉云端、悬浮球显示「不连接」。
+静态文件照常加载，只有 XHR/fetch 被浏览器拦掉，所以看起来像断网，其实网络是通的。
+
+机制：`ALLOW_ORIGIN` 是**精确匹配**的逗号分隔名单，未命中的来源会回第一个来源
+（`lib/http.js:13`：`allow = (... indexOf(origin) >= 0) ? origin : (list[0] || '*')`），
+浏览器发现响应的 `Access-Control-Allow-Origin` 不是自己，直接拒绝。
+
+已踩过的两次：
+
+| 时间 | 漏掉的来源 | 表现 |
+|---|---|---|
+| 2026-12-12 | `lite.yongjiu.ccwu.cc`、`webchat.yongjiu.ccwu.cc` | 两个自定义域下 DeepSeek/Grok 全线不可用 |
+| 更早 | `lite-3d8c30u.maozi.io` | 帽子云域名下跨域无法使用（见 webchat-lite v2.4.1） |
+
+**当前白名单**（三处必须同步：`wrangler.toml`、`deploy-api.mjs`、本节）：
+
+```
+https://nav.yongjiu.ccwu.cc
+https://lite.yongjiu.ccwu.cc
+https://lite1-3d8c30u.maozi.io
+https://lite-3d8c30u.maozi.io
+https://webchat.yongjiu.ccwu.cc
+https://webchat-10i3d8c30u.maozi.io
+https://xdd2024030565-spec.github.io
+```
+
+排查纪律：
+
+- **不要只用 `curl` 验证**。`curl` 不校验 CORS，线上挂了它也回 200，最容易误判成「服务正常」。
+  要用真实浏览器在页面上下文里 fetch（CDP / DevTools 的 Console 都行）。
+- 建议加一条快速自检：`curl -s -D - -o /dev/null -H "Origin: https://<你的域名>" https://deepseek-web.yongjiu.ccwu.cc/health | grep -i access-control-allow-origin`
+  —— 回显的必须**正好是你的域名**（或 `*`），回显成别的域名就是没放行。
+- 新增域名后必须 `wrangler deploy`（或跑 `deploy-api.mjs`）才生效，只改仓库文件不算数。

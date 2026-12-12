@@ -17,7 +17,13 @@ fallthrough = true
 
 [vars]
 # 允许跨域的前端来源（英文逗号分隔；* 表示任意站点，不推荐）
-ALLOW_ORIGIN = "https://nav.yongjiu.ccwu.cc,https://lite1-3d8c30u.maozi.io,https://xdd2024030565-spec.github.io,https://lite-3d8c30u.maozi.io,https://webchat-10i3d8c30u.maozi.io"
+#
+# ⚠️ 漏配的后果是「页面能打开、但所有内容都是离线的」：静态文件照常加载，
+#    而 XHR/fetch 全被浏览器 CORS 拦掉，站点看起来像断网了。
+#    curl 测不出来（curl 不校 CORS），必须在真浏览器里验证。
+#    已出现过两次同类事故：lite.yongjiu.ccwu.cc 与 webchat.yongjiu.ccwu.cc
+#    上线后忘了加进名单，导致这两个域名下 DeepSeek/Grok 全线不可用。
+ALLOW_ORIGIN = "https://nav.yongjiu.ccwu.cc,https://lite.yongjiu.ccwu.cc,https://lite1-3d8c30u.maozi.io,https://lite-3d8c30u.maozi.io,https://webchat.yongjiu.ccwu.cc,https://webchat-10i3d8c30u.maozi.io,https://xdd2024030565-spec.github.io"
 # 深度思考开关：auto（按 model 名判断）/ enabled / disabled
 THINKING = "auto"
 # 联网搜索开关：auto / enabled / disabled
