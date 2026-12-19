@@ -43,6 +43,15 @@
   ],
   "links": [
     {
+      "id": "mxui9b3qnvduz",
+      "url": "https://portal.worldfirst.com.cn/dashboard",
+      "title": "https://portal.worldfirst.com.cn/dashboard",
+      "categoryId": "default",
+      "note": "",
+      "pinned": false,
+      "added": "2026-12-19T14:21:19.862Z"
+    },
+    {
       "id": "mxlajsv1q4asg",
       "url": "https://uuapi.io/dashboard",
       "title": "UU中转站",
