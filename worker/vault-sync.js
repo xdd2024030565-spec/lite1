@@ -1,4 +1,4 @@
-// Cloudflare Worker · 通用 JSON 同步后端（KV 版）v4
+// Cloudflare Worker · 通用 JSON 同步后端（R2 版）v5
 // 路由：
 //   OPTIONS /vault | /memo | /memo/<token>   -> CORS 预检
 //   GET/PUT /vault        -> 密码库密文信封（Bearer SYNC_KEY 必需）
@@ -13,7 +13,7 @@
 //   命中则回显该 Origin；未命中回第一个来源（浏览器会自行拒绝，属预期行为）。
 //   注意：来源里不要带结尾斜杠；多个来源用英文逗号分隔，不要有空格以外的歧义字符。
 //
-// KV：key "vault" / key "memo"（复用同一 namespace）。
+// R2：对象 "vault" / "memo"（复用同一 bucket）。get() 返回 R2Object，须 .text() 取正文；未找到返回 null。
 
 const KEY_BY_PATH = { "/vault": "vault", "/memo": "memo" };
 
@@ -38,8 +38,7 @@ function pickOrigin(requestOrigin, allowed) {
   return "*";
 }
 
-export default {
-  async fetch(request, env) {
+async function handle(request, env) {
     const allowed = parseAllowedOrigins(env.ALLOW_ORIGIN);
     const reqOrigin = request.headers.get("Origin") || "";
     const allowOrigin = pickOrigin(reqOrigin, allowed);
@@ -99,11 +98,13 @@ export default {
     }
 
     if (request.method === "GET") {
-      const value = await env.VAULT_KV.get(kvKey);
+      // R2 get() 返回 R2ObjectBody（含 .text()）；未找到返回 null。
+      const value = await env.VAULT_S3.get(kvKey);
       if (value === null) {
         return jsonResp({ error: "Not Found" }, 404, corsHeaders);
       }
-      return new Response(value, {
+      const text = await value.text();
+      return new Response(text, {
         status: 200,
         headers: Object.assign({}, corsHeaders, { "Content-Type": "application/json" })
       });
@@ -121,13 +122,24 @@ export default {
       try { JSON.parse(text); } catch (e) {
         return jsonResp({ error: "Invalid JSON" }, 400, corsHeaders);
       }
-      await env.VAULT_KV.put(kvKey, text);
+      await env.VAULT_S3.put(kvKey, text);
       return jsonResp({ ok: true, key: kvKey }, 200, corsHeaders);
     }
 
-    return jsonResp({ error: "Method Not Allowed" }, 405, corsHeaders);
-  }
-};
+  return jsonResp({ error: "Method Not Allowed" }, 405, corsHeaders);
+}
+
+// 经典 Worker 格式：绑定注入为全局变量，而非 env 参数。
+// 本账号的 vault-sync 脚本以 classic 格式注册（ES module 入口会被 API 拒绝）。
+addEventListener('fetch', (event) => {
+  const env = {
+    ALLOW_ORIGIN: typeof ALLOW_ORIGIN !== 'undefined' ? ALLOW_ORIGIN : undefined,
+    MEMO_TOKEN: typeof MEMO_TOKEN !== 'undefined' ? MEMO_TOKEN : undefined,
+    SYNC_KEY: typeof SYNC_KEY !== 'undefined' ? SYNC_KEY : undefined,
+    VAULT_S3: typeof VAULT_S3 !== 'undefined' ? VAULT_S3 : undefined,
+  };
+  event.respondWith(handle(event.request, env));
+});
 
 function jsonResp(obj, status, headers) {
   return new Response(JSON.stringify(obj), {

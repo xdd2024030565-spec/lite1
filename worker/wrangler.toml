@@ -2,9 +2,9 @@ name = "vault-sync"
 main = "vault-sync.js"
 compatibility_date = "2024-11-01"
 
-[[kv_namespaces]]
-binding = "VAULT_KV"
-id = "dadc5158a42140c2a1c210a9ee28ccec"
+[[r2_buckets]]
+binding = "VAULT_S3"
+bucket_name = "vault-sync"
 
 [vars]
 # 允许跨域读写的前端来源（英文逗号分隔，精确匹配，不要结尾斜杠）。

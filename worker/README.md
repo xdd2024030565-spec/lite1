@@ -1,4 +1,4 @@
-# vault-sync Worker（Cloudflare Workers KV）· 部署说明
+# vault-sync Worker（Cloudflare R2）· 部署说明
 
 密码库密文同步后端。**只存密文**，服务端不做任何解密。
 
@@ -6,13 +6,13 @@
 
 npm i -g wrangler && wrangler login
 
-wrangler kv namespace create VAULT_KV → 复制返回的 id 填入 wrangler.toml
+wrangler r2 bucket create vault-sync → 桶名填入 wrangler.toml 的 bucket_name
 
 把 vault-sync.js 与 wrangler.toml 放在同一目录，wrangler deploy
 
 wrangler secret put SYNC_KEY → 粘贴一个高强度随机串（例如 openssl rand -hex 32 的输出）
 
-记录部署后的 URL，例如 https://vault-sync.<你的子域>.workers.dev/vault
+记录部署后的 URL，例如 https://vault-sync.<你的子域>.workers.dev/vault（存储后端为 R2 桶 vault-sync，读写额度远高于原 KV）
 
 在密码库面板点同步栏的 ⚙️，URL 填上一步的地址，密钥填第 4 步的 SYNC_KEY
 
@@ -97,3 +97,8 @@ DevTools → Network → 切到 Offline。
 localStorage 里只应有：vault_meta（salt/iter + 密文验证块）、vault_cipher（密文）、vault_local_ts（明文时间戳）、vault_sync_enabled、可选的 vault_sync_url、vault_sync_key。没有明文条目，没有派生密钥。
 
 上锁后再看 DevTools Console：V.key、V.items 应为 null。
+
+## 更新记录
+
+- 2026-12-20：存储后端从 Cloudflare Workers KV 迁移到 R2 桶 `vault-sync`（读写额度远高于 KV 的 1000 次/天）。`wrangler.toml` 用 `[[r2_buckets]]`，Worker 内 `get()` 返回 R2Object 须 `.text()` 取正文、未找到返回 `null`。原有 `memo` 数据已字节级校验迁入新桶。部署采用 classic 格式（本账号 Script Upload API 拒 ESM 入口），secrets（SYNC_KEY/MEMO_TOKEN）通过 `keep_bindings` 保留，无需明文。
+
