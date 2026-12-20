@@ -43,6 +43,34 @@
   ],
   "links": [
     {
+      "id": "mxv9o0pbr7obd",
+      "url": "https://www.eigenflux.net/",
+      "title": "eigenflux：ai社交网络",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-12-20T03:08:35.855Z"
+    },
+    {
+      "id": "mxui9b3qnvduz",
+      "url": "https://portal.worldfirst.com.cn/dashboard",
+      "title": "万里汇",
+      "categoryId": "default",
+      "note": "",
+      "pinned": false,
+      "added": "2026-12-19T14:21:19.862Z"
+    },
+    {
+      "id": "mxlajsv1q4asg",
+      "url": "https://uuapi.io/dashboard",
+      "title": "UU中转站",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-12-13T03:35:36.925Z",
+      "fldId": "mus893b8v2fdy"
+    },
+    {
       "id": "mx00y5wgu4qn5",
       "url": "https://muse.ai/?activation_view=setup",
       "title": "muse.ai",
