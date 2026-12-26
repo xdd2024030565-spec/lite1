@@ -1,1 +1,403 @@
-{"siteName":"lite1","settings":{"theme":"auto","fontSize":16},"categories":[{"id":"default","name":"常用"},{"id":"mto48v08thojk","name":"阅读"},{"id":"mto9jczb664su","name":"网络"},{"id":"mtpf5a1lzn0d3","name":"AI"},{"id":"mtybfaohc8dx5","name":"MC"},{"id":"muicpu9tssv9s","name":"服务器"},{"id":"muo5mkstn4z73","name":"css主题"}],"folders":[{"id":"mus893b8v2fdy","name":"中转","categoryId":"mtpf5a1lzn0d3"}],"links":[{"id":"g1797748462903987","url":"http://www.aixiashu.la","title":"爱下书小说网","categoryId":"mto48v08thojk","note":"","pinned":false,"added":"2026-12-20T06:34:22.000Z"},{"id":"mxv9o0pbr7obd","url":"https://www.eigenflux.ai/dashboard/home","title":"eigenflux：ai社交网络","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-12-20T03:08:35.855Z"},{"id":"mxui9b3qnvduz","url":"https://portal.worldfirst.com.cn/dashboard","title":"万里汇","categoryId":"default","note":"","pinned":false,"added":"2026-12-19T14:21:19.862Z"},{"id":"mxlajsv1q4asg","url":"https://uuapi.io/dashboard","title":"UU中转站","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-12-13T03:35:36.925Z","fldId":"mus893b8v2fdy"},{"id":"mx00y5wgu4qn5","url":"https://muse.ai/?activation_view=setup","title":"muse.ai","categoryId":"muicpu9tssv9s","note":"","pinned":false,"added":"2026-11-28T06:23:41.152Z"},{"id":"mwrg47g0035fn","url":"https://console.tailscale.com/admin/dns","title":"tailscale","categoryId":"mto9jczb664su","note":"","pinned":false,"added":"2026-11-22T06:18:21.744Z"},{"id":"mwrdn92roe36q","url":"https://agent.teleai.com.cn/teleagent","title":"t天翼ai：云电脑","categoryId":"muicpu9tssv9s","note":"","pinned":false,"added":"2026-11-22T05:09:11.475Z"},{"id":"mwrcez4e4xdkb","url":"https://instabox.sh/?ref=mtca53ek","title":"instabox：云电脑","categoryId":"muicpu9tssv9s","note":"","pinned":false,"added":"2026-11-22T04:34:45.710Z"},{"id":"mwf4oozc8behc","url":"https://opusmc-10h3d8c30u.maozi.io/","title":"OpusMC：网页版mc","categoryId":"mtybfaohc8dx5","note":"","pinned":false,"added":"2026-11-13T15:25:08.088Z"},{"id":"mvx1hhmc6ifxe","url":"https://platform.xiaomimimo.com/console/balance?userId=6900400746","title":"xiaomimimo","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-10-31T23:35:41.940Z"},{"id":"mus3si2r33mks","url":"https://apiranking.com/","title":"APIranking中转查询","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-10-03T08:01:41.763Z","fldId":"mus893b8v2fdy"},{"id":"muqvvk0020j3a","url":"https://api.huanling.icu/keys","title":"幻灵中转站","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-10-02T11:32:21.120Z","fldId":"mus893b8v2fdy"},{"id":"muqu6ovvjv32w","url":"https://ai.docode.life/console","title":"docode中转站","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-10-02T10:45:01.435Z","fldId":"mus893b8v2fdy"},{"id":"muqsgndhx8hnc","url":"https://apitiantian.com/dashboard","title":"天天中转站","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-10-02T09:56:46.805Z","fldId":"mus893b8v2fdy"},{"id":"muqrs1b8d15zr","url":"https://www.hvoyai.com/sites/totokenscc/","title":"禾维中转查询","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-10-02T09:37:38.468Z","fldId":"mus893b8v2fdy"},{"id":"muqj6o2plaiql","url":"https://platform.sensenova.ai/console","title":"商汤日日新（海外）","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-10-02T05:37:04.609Z"},{"id":"muplwj5fs9uvy","url":"https://dash.maoziyun.com/project/3918/stats","title":"帽子云","categoryId":"muicpu9tssv9s","note":"","pinned":false,"added":"2026-10-01T14:05:24.339Z"},{"id":"mupdcmpb0vgvt","url":"https://gitee.com/?svcp_stk=1_tRLJ5vpado4UGlb79rg9sVyYRJZVWfcJ7YI0cVWISNd_ZbDgZ_5Sa_-d1cgrj4zRpgxblGnmkPkW-bS3_6mN6cRdp78D3Slw95FF1jkN8fOrA359lAgRgZ8N9n6vfnqANhMcX2VbPoc4THAvUl9VbZhPYY7IC2MS0Oo_7VZQ-wugzyPZQID6T9g9FX1ZXCLP4wPTB-UZp-Grcgtv37dLlA%3D%3D","title":"gitee","categoryId":"default","note":"","pinned":false,"added":"2026-10-01T10:05:58.895Z"},{"id":"mup4a8cavno1b","url":"https://platform.sensenova.cn/console","title":"商汤日日新","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-10-01T05:52:10.426Z"},{"id":"muicqlhdfnxis","url":"https://wispbyte.com/client/servers/b53924da/console","title":"wispbyte","categoryId":"muicpu9tssv9s","note":"","pinned":false,"added":"2026-09-26T12:14:27.649Z"},{"id":"muibotoo5hj6t","url":"https://sillydev.co.uk/panel/server/0488bc1c","title":"silly development","categoryId":"muicpu9tssv9s","note":"","pinned":false,"added":"2026-09-26T11:45:05.352Z"},{"id":"mui0puzj1acma","url":"https://chatgpt.com/","title":"Chatgpt","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-09-26T06:37:57.919Z"},{"id":"mughz01pbyq9o","url":"https://discord.com/channels/@me","title":"discord","categoryId":"default","note":"","pinned":false,"added":"2026-09-25T05:05:25.501Z"},{"id":"mughltcadvsfk","url":"https://mcjs.link/","title":"mcjs：网页版mc","categoryId":"mtybfaohc8dx5","note":"","pinned":false,"added":"2026-09-25T04:55:10.282Z"},{"id":"mu810qevqhchj","url":"https://cto.new/","title":"cto","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-09-19T06:48:43.447Z"},{"id":"mu7x5n8hwp1md","url":"https://modrinth.com/discover/mods","title":"modrinth","categoryId":"mtybfaohc8dx5","note":"","pinned":false,"added":"2026-09-19T05:00:34.145Z"},{"id":"mu7wmvqnl8756","url":"https://www.curseforge.com/minecraft","title":"curseforge","categoryId":"mtybfaohc8dx5","note":"","pinned":false,"added":"2026-09-19T04:45:58.703Z"},{"id":"mu72ilwy82vxo","url":"https://www.codebuddy.ai/agents","title":"codebuddy","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-09-18T14:42:50.866Z"},{"id":"mtyf7mifcd40z","url":"https://platform.deepseek.com/usage","title":"deepseek","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-09-12T13:28:17.847Z"},{"id":"mtybfh9jtevlf","url":"https://www.mcmod.cn/v2/","title":"mc百科","categoryId":"mtybfaohc8dx5","note":"","pinned":false,"added":"2026-09-12T11:42:25.831Z"},{"id":"mtybe371no69s","url":"https://huggingface.co/","title":"huggingface","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-09-12T11:41:20.941Z"},{"id":"mtpfbpir7ix4d","url":"https://www.bing.com/","title":"必应","categoryId":"default","note":"","pinned":false,"added":"2026-09-06T06:21:32.787Z"},{"id":"mtpf6q298jrsr","url":"https://duck.ai/","title":"DuckDuckGo AI Chat","categoryId":"mtpf5a1lzn0d3","note":"","pinned":false,"added":"2026-09-06T06:17:40.209Z"},{"id":"mtoaw8ou5p5ci","url":"https://yongjiu.ccwu.cc/admin","title":"edgetunnel-自建1","categoryId":"mto9jczb664su","note":"","pinned":false,"added":"2026-09-05T11:29:46.494Z"},{"id":"mto9h349lb4bl","url":"https://jfw6dhzm3i-bjy7cxrd.pages.dev/xdd12345678/login","title":"BPB panel-自建2","categoryId":"mto9jczb664su","note":"","pinned":false,"added":"2026-09-05T10:49:59.817Z"},{"id":"mto47insy94sh","url":"https://dash.cloudflare.com/b9865b22dc4d64174713371c293e700f/home","title":"cloudflare","categoryId":"default","note":"","pinned":false,"added":"2026-09-05T08:22:35.320Z"},{"id":"mtnyjn2dwguob","url":"https://www.sudugu.cc/top/lastupdate/1.html","title":"速读谷","categoryId":"mto48v08thojk","note":"","pinned":false,"added":"2026-09-05T05:44:03.205Z"},{"id":"mtn1tz4kg63cl","url":"http://www.github.com","title":"github","categoryId":"default","note":"","pinned":false,"added":"2026-09-04T14:28:18.068Z"}]}
+{
+  "siteName": "lite1",
+  "settings": {
+    "theme": "auto",
+    "fontSize": 16
+  },
+  "categories": [
+    {
+      "id": "default",
+      "name": "常用"
+    },
+    {
+      "id": "mto48v08thojk",
+      "name": "阅读"
+    },
+    {
+      "id": "mto9jczb664su",
+      "name": "网络"
+    },
+    {
+      "id": "mtpf5a1lzn0d3",
+      "name": "AI"
+    },
+    {
+      "id": "mtybfaohc8dx5",
+      "name": "MC"
+    },
+    {
+      "id": "muicpu9tssv9s",
+      "name": "服务器"
+    },
+    {
+      "id": "muo5mkstn4z73",
+      "name": "css主题"
+    }
+  ],
+  "folders": [
+    {
+      "id": "mus893b8v2fdy",
+      "name": "中转",
+      "categoryId": "mtpf5a1lzn0d3"
+    }
+  ],
+  "links": [
+    {
+      "id": "my4dfj4gwnzlo",
+      "url": "https://lightvela.com/agents?bot=ins-c134ec60d07f45a99b18c52e56c3552b",
+      "title": "https://lightvela.com/agents?bot=ins-c134ec60d07f45a99b18c52e56c3552b",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-12-26T12:03:53.872Z"
+    },
+    {
+      "id": "g1797748462903987",
+      "url": "http://www.aixiashu.la",
+      "title": "爱下书小说网",
+      "categoryId": "mto48v08thojk",
+      "note": "",
+      "pinned": false,
+      "added": "2026-12-20T06:34:22.000Z"
+    },
+    {
+      "id": "mxv9o0pbr7obd",
+      "url": "https://www.eigenflux.ai/dashboard/home",
+      "title": "eigenflux：ai社交网络",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-12-20T03:08:35.855Z"
+    },
+    {
+      "id": "mxui9b3qnvduz",
+      "url": "https://portal.worldfirst.com.cn/dashboard",
+      "title": "万里汇",
+      "categoryId": "default",
+      "note": "",
+      "pinned": false,
+      "added": "2026-12-19T14:21:19.862Z"
+    },
+    {
+      "id": "mxlajsv1q4asg",
+      "url": "https://uuapi.io/dashboard",
+      "title": "UU中转站",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-12-13T03:35:36.925Z",
+      "fldId": "mus893b8v2fdy"
+    },
+    {
+      "id": "mx00y5wgu4qn5",
+      "url": "https://muse.ai/?activation_view=setup",
+      "title": "muse.ai",
+      "categoryId": "muicpu9tssv9s",
+      "note": "",
+      "pinned": false,
+      "added": "2026-11-28T06:23:41.152Z"
+    },
+    {
+      "id": "mwrg47g0035fn",
+      "url": "https://console.tailscale.com/admin/dns",
+      "title": "tailscale",
+      "categoryId": "mto9jczb664su",
+      "note": "",
+      "pinned": false,
+      "added": "2026-11-22T06:18:21.744Z"
+    },
+    {
+      "id": "mwrdn92roe36q",
+      "url": "https://agent.teleai.com.cn/teleagent",
+      "title": "t天翼ai：云电脑",
+      "categoryId": "muicpu9tssv9s",
+      "note": "",
+      "pinned": false,
+      "added": "2026-11-22T05:09:11.475Z"
+    },
+    {
+      "id": "mwrcez4e4xdkb",
+      "url": "https://instabox.sh/?ref=mtca53ek",
+      "title": "instabox：云电脑",
+      "categoryId": "muicpu9tssv9s",
+      "note": "",
+      "pinned": false,
+      "added": "2026-11-22T04:34:45.710Z"
+    },
+    {
+      "id": "mwf4oozc8behc",
+      "url": "https://opusmc-10h3d8c30u.maozi.io/",
+      "title": "OpusMC：网页版mc",
+      "categoryId": "mtybfaohc8dx5",
+      "note": "",
+      "pinned": false,
+      "added": "2026-11-13T15:25:08.088Z"
+    },
+    {
+      "id": "mvx1hhmc6ifxe",
+      "url": "https://platform.xiaomimimo.com/console/balance?userId=6900400746",
+      "title": "xiaomimimo",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-10-31T23:35:41.940Z"
+    },
+    {
+      "id": "mus3si2r33mks",
+      "url": "https://apiranking.com/",
+      "title": "APIranking中转查询",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-10-03T08:01:41.763Z",
+      "fldId": "mus893b8v2fdy"
+    },
+    {
+      "id": "muqvvk0020j3a",
+      "url": "https://api.huanling.icu/keys",
+      "title": "幻灵中转站",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-10-02T11:32:21.120Z",
+      "fldId": "mus893b8v2fdy"
+    },
+    {
+      "id": "muqu6ovvjv32w",
+      "url": "https://ai.docode.life/console",
+      "title": "docode中转站",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-10-02T10:45:01.435Z",
+      "fldId": "mus893b8v2fdy"
+    },
+    {
+      "id": "muqsgndhx8hnc",
+      "url": "https://apitiantian.com/dashboard",
+      "title": "天天中转站",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-10-02T09:56:46.805Z",
+      "fldId": "mus893b8v2fdy"
+    },
+    {
+      "id": "muqrs1b8d15zr",
+      "url": "https://www.hvoyai.com/sites/totokenscc/",
+      "title": "禾维中转查询",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-10-02T09:37:38.468Z",
+      "fldId": "mus893b8v2fdy"
+    },
+    {
+      "id": "muqj6o2plaiql",
+      "url": "https://platform.sensenova.ai/console",
+      "title": "商汤日日新（海外）",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-10-02T05:37:04.609Z"
+    },
+    {
+      "id": "muplwj5fs9uvy",
+      "url": "https://dash.maoziyun.com/project/3918/stats",
+      "title": "帽子云",
+      "categoryId": "muicpu9tssv9s",
+      "note": "",
+      "pinned": false,
+      "added": "2026-10-01T14:05:24.339Z"
+    },
+    {
+      "id": "mupdcmpb0vgvt",
+      "url": "https://gitee.com/?svcp_stk=1_tRLJ5vpado4UGlb79rg9sVyYRJZVWfcJ7YI0cVWISNd_ZbDgZ_5Sa_-d1cgrj4zRpgxblGnmkPkW-bS3_6mN6cRdp78D3Slw95FF1jkN8fOrA359lAgRgZ8N9n6vfnqANhMcX2VbPoc4THAvUl9VbZhPYY7IC2MS0Oo_7VZQ-wugzyPZQID6T9g9FX1ZXCLP4wPTB-UZp-Grcgtv37dLlA%3D%3D",
+      "title": "gitee",
+      "categoryId": "default",
+      "note": "",
+      "pinned": false,
+      "added": "2026-10-01T10:05:58.895Z"
+    },
+    {
+      "id": "mup4a8cavno1b",
+      "url": "https://platform.sensenova.cn/console",
+      "title": "商汤日日新",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-10-01T05:52:10.426Z"
+    },
+    {
+      "id": "muicqlhdfnxis",
+      "url": "https://wispbyte.com/client/servers/b53924da/console",
+      "title": "wispbyte",
+      "categoryId": "muicpu9tssv9s",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-26T12:14:27.649Z"
+    },
+    {
+      "id": "muibotoo5hj6t",
+      "url": "https://sillydev.co.uk/panel/server/0488bc1c",
+      "title": "silly development",
+      "categoryId": "muicpu9tssv9s",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-26T11:45:05.352Z"
+    },
+    {
+      "id": "mui0puzj1acma",
+      "url": "https://chatgpt.com/",
+      "title": "Chatgpt",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-26T06:37:57.919Z"
+    },
+    {
+      "id": "mughz01pbyq9o",
+      "url": "https://discord.com/channels/@me",
+      "title": "discord",
+      "categoryId": "default",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-25T05:05:25.501Z"
+    },
+    {
+      "id": "mughltcadvsfk",
+      "url": "https://mcjs.link/",
+      "title": "mcjs：网页版mc",
+      "categoryId": "mtybfaohc8dx5",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-25T04:55:10.282Z"
+    },
+    {
+      "id": "mu810qevqhchj",
+      "url": "https://cto.new/",
+      "title": "cto",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-19T06:48:43.447Z"
+    },
+    {
+      "id": "mu7x5n8hwp1md",
+      "url": "https://modrinth.com/discover/mods",
+      "title": "modrinth",
+      "categoryId": "mtybfaohc8dx5",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-19T05:00:34.145Z"
+    },
+    {
+      "id": "mu7wmvqnl8756",
+      "url": "https://www.curseforge.com/minecraft",
+      "title": "curseforge",
+      "categoryId": "mtybfaohc8dx5",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-19T04:45:58.703Z"
+    },
+    {
+      "id": "mu72ilwy82vxo",
+      "url": "https://www.codebuddy.ai/agents",
+      "title": "codebuddy",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-18T14:42:50.866Z"
+    },
+    {
+      "id": "mtyf7mifcd40z",
+      "url": "https://platform.deepseek.com/usage",
+      "title": "deepseek",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-12T13:28:17.847Z"
+    },
+    {
+      "id": "mtybfh9jtevlf",
+      "url": "https://www.mcmod.cn/v2/",
+      "title": "mc百科",
+      "categoryId": "mtybfaohc8dx5",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-12T11:42:25.831Z"
+    },
+    {
+      "id": "mtybe371no69s",
+      "url": "https://huggingface.co/",
+      "title": "huggingface",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-12T11:41:20.941Z"
+    },
+    {
+      "id": "mtpfbpir7ix4d",
+      "url": "https://www.bing.com/",
+      "title": "必应",
+      "categoryId": "default",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-06T06:21:32.787Z"
+    },
+    {
+      "id": "mtpf6q298jrsr",
+      "url": "https://duck.ai/",
+      "title": "DuckDuckGo AI Chat",
+      "categoryId": "mtpf5a1lzn0d3",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-06T06:17:40.209Z"
+    },
+    {
+      "id": "mtoaw8ou5p5ci",
+      "url": "https://yongjiu.ccwu.cc/admin",
+      "title": "edgetunnel-自建1",
+      "categoryId": "mto9jczb664su",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-05T11:29:46.494Z"
+    },
+    {
+      "id": "mto9h349lb4bl",
+      "url": "https://jfw6dhzm3i-bjy7cxrd.pages.dev/xdd12345678/login",
+      "title": "BPB panel-自建2",
+      "categoryId": "mto9jczb664su",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-05T10:49:59.817Z"
+    },
+    {
+      "id": "mto47insy94sh",
+      "url": "https://dash.cloudflare.com/b9865b22dc4d64174713371c293e700f/home",
+      "title": "cloudflare",
+      "categoryId": "default",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-05T08:22:35.320Z"
+    },
+    {
+      "id": "mtnyjn2dwguob",
+      "url": "https://www.sudugu.cc/top/lastupdate/1.html",
+      "title": "速读谷",
+      "categoryId": "mto48v08thojk",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-05T05:44:03.205Z"
+    },
+    {
+      "id": "mtn1tz4kg63cl",
+      "url": "http://www.github.com",
+      "title": "github",
+      "categoryId": "default",
+      "note": "",
+      "pinned": false,
+      "added": "2026-09-04T14:28:18.068Z"
+    }
+  ]
+}
